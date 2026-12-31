@@ -1,0 +1,30 @@
+# Yunqi et al. Scenario 2 (3x5x3 vessel and yard, 45 containers, 8 groups).
+name: s2
+output_dir: runs/group
+environment:
+  vessel_shape: [3, 5, 3]
+  yard_shape: [3, 5, 3]
+  num_containers: 45
+  group_num: 8
+  group_placement: random
+  seed: 4307            # only used at construction; instance seed is set per episode
+instances:
+  train: {mode: random, low: 0, high: 1000000}
+  eval: {mode: range, start: 1000000, count: 50}
+group_env:
+  group_size: 4
+  lookahead_slots: 0
+  reward_timing: commit
+  gamma: 1.0
+  discount_mode: per_assignment
+  feasibility_filter: counts
+  on_dead_end: raise
+  max_candidates: null
+  verify: true
+  sequencer: env_default
+network:
+  d_model: 64
+  n_heads: 4
+  n_layers: 2
+  ff: 128
+  stage_conditioning: heads

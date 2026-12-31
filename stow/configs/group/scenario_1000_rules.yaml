@@ -1,0 +1,19 @@
+# 1000-container transfer benchmark: scenario_200_rules.yaml with five times as many bays.
+# Bay layout, class sizes (five boxes, final class of ten), stack limit and rule shares are unchanged.
+base: scenario_200_rules.yaml
+name: transfer_1000_rules
+environment:
+  vessel_shape: [50, 5, 4]
+  yard_shape: [50, 5, 4]
+  num_containers: 1000
+  group_num: 199
+  cargo:
+    active_reefers: 110
+    powered_slots: 180
+    rules:
+      pallet_wide: 65
+      wide_slots: 180
+      deck_only: 45
+      hold_only: 45
+instances:
+  test: {mode: range, start: 6000000, count: 200}

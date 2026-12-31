@@ -1,0 +1,10 @@
+# Original S5i geometry with crossing classes and the scaled S2 cargo rules.
+base: scenario_200_rules.yaml
+name: s5i_rules
+environment:
+  vessel_shape: [8, 5, 5]
+  yard_shape: [8, 5, 5]
+  group_num: 12
+  cargo:
+    mask: chain
+    stack_limit_t: 90

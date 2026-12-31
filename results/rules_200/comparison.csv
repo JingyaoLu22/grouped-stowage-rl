@@ -1,0 +1,14 @@
+﻿method,group_size,training,mean_reshuffles,gap,optimal_count,n,optimal_percent
+Full MILP,200,,141.475,0.0,200,200,100.0
+Greedy,1,,145.295,3.82,4,200,2.0
+Group-based MILP,1,,145.35,3.875,6,200,3.0
+ISQ,1,layer,143.89,2.415,17,200,8.5
+RL-D²,1,layer,144.265,2.79,12,200,6.0
+SRL,1,layer,146.255,4.78,4,200,2.0
+Group-based MILP,2,,144.88,3.405,11,200,5.5
+Group-based MILP,4,,144.38,2.905,10,200,5.0
+ISQ,4,layer,143.8,2.325,20,200,10.0
+RL-D²,4,layer,143.925,2.45,17,200,8.5
+SRL,4,layer,144.31,2.835,14,200,7.0
+Group-based MILP,8,,143.36,1.885,30,200,15.0
+Group-based MILP,15,,142.665,1.19,62,200,31.0

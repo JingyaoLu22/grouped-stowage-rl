@@ -1,0 +1,142 @@
+{
+  "test_cases": 200,
+  "horizon": 45,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "local_greedy_completed": 10,
+  "optimal_mean": 16.43,
+  "random": {
+    "mean_shifters": 22.64,
+    "run_means": [
+      22.64
+    ],
+    "completed": 200,
+    "optimal_fraction": 0.0,
+    "forced_fraction": 0.3966666666666667,
+    "gap_to_optimal": 6.21,
+    "minus_greedy": [
+      2.825,
+      2.5,
+      3.155
+    ],
+    "minus_window": [
+      5.8,
+      5.51,
+      6.095
+    ]
+  },
+  "greedy": {
+    "mean_shifters": 19.815,
+    "run_means": [
+      19.815
+    ],
+    "completed": 200,
+    "optimal_fraction": 0.025,
+    "forced_fraction": 0.3958888888888889,
+    "gap_to_optimal": 3.385,
+    "minus_greedy": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "minus_window": [
+      2.975,
+      2.765,
+      3.18
+    ]
+  },
+  "window": {
+    "mean_shifters": 16.84,
+    "run_means": [
+      16.84
+    ],
+    "completed": 200,
+    "optimal_fraction": 0.68,
+    "forced_fraction": 0.39699999999999996,
+    "gap_to_optimal": 0.41,
+    "minus_greedy": [
+      -2.975,
+      -3.18,
+      -2.765
+    ],
+    "minus_window": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "mlp": {
+    "mean_shifters": 18.928333333333335,
+    "run_means": [
+      18.845,
+      19.11,
+      18.83
+    ],
+    "completed": 600,
+    "optimal_fraction": 0.07166666666666667,
+    "forced_fraction": 0.39562962962962966,
+    "gap_to_optimal": 2.498333333333333,
+    "minus_greedy": [
+      -0.8866666666666666,
+      -1.0966666666666667,
+      -0.675
+    ],
+    "minus_window": [
+      2.088333333333333,
+      1.95,
+      2.231666666666667
+    ]
+  },
+  "shared": {
+    "mean_shifters": 17.051666666666666,
+    "run_means": [
+      16.98,
+      17.17,
+      17.005
+    ],
+    "completed": 600,
+    "optimal_fraction": 0.55,
+    "forced_fraction": 0.38766666666666666,
+    "gap_to_optimal": 0.6216666666666667,
+    "minus_greedy": [
+      -2.763333333333333,
+      -2.9667083333333335,
+      -2.563333333333334
+    ],
+    "minus_window": [
+      0.21166666666666673,
+      0.131625,
+      0.29166666666666674
+    ],
+    "minus_hidden": [
+      0.055,
+      -0.008333333333333333,
+      0.12333333333333332
+    ]
+  },
+  "hidden": {
+    "mean_shifters": 16.996666666666666,
+    "run_means": [
+      16.825,
+      17.035,
+      17.13
+    ],
+    "completed": 600,
+    "optimal_fraction": 0.5883333333333334,
+    "forced_fraction": 0.3961111111111111,
+    "gap_to_optimal": 0.5666666666666665,
+    "minus_greedy": [
+      -2.818333333333334,
+      -3.0250416666666666,
+      -2.61
+    ],
+    "minus_window": [
+      0.1566666666666666,
+      0.09833333333333334,
+      0.21499999999999994
+    ]
+  }
+}

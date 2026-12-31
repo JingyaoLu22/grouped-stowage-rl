@@ -1,0 +1,115 @@
+{
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_cases": 200,
+  "K1": {
+    "mean_shifters": 17.483333333333334,
+    "per_training_seed": [
+      17.485,
+      17.46,
+      17.505
+    ],
+    "rollouts_completed": 600,
+    "decisions_per_case": 45,
+    "median_ms_including_reset": 37.625812999976915,
+    "timed_rollouts": 90,
+    "median_policy_ms": 11.599250008657691,
+    "minus_K1": {
+      "mean": 0.0,
+      "per_training_seed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ci95_cases": [
+        0.0,
+        0.0
+      ],
+      "wins_ties_losses": [
+        0,
+        600,
+        0
+      ]
+    }
+  },
+  "K2": {
+    "mean_shifters": 17.515,
+    "per_training_seed": [
+      17.515,
+      17.485,
+      17.545
+    ],
+    "rollouts_completed": 600,
+    "decisions_per_case": 23,
+    "median_ms_including_reset": 24.192104498069966,
+    "timed_rollouts": 90,
+    "median_policy_ms": 6.0525185017468175,
+    "minus_K1": {
+      "mean": 0.03166666666666667,
+      "per_training_seed": [
+        0.03,
+        0.025,
+        0.04
+      ],
+      "ci95_cases": [
+        -0.03833333333333333,
+        0.1
+      ],
+      "wins_ties_losses": [
+        108,
+        360,
+        132
+      ]
+    }
+  },
+  "K4": {
+    "mean_shifters": 17.61,
+    "per_training_seed": [
+      17.67,
+      17.515,
+      17.645
+    ],
+    "rollouts_completed": 600,
+    "decisions_per_case": 12,
+    "median_ms_including_reset": 21.247499998935382,
+    "timed_rollouts": 90,
+    "median_policy_ms": 3.2685425012459746,
+    "minus_K1": {
+      "mean": 0.12666666666666668,
+      "per_training_seed": [
+        0.185,
+        0.055,
+        0.14
+      ],
+      "ci95_cases": [
+        0.02500000000000001,
+        0.22666666666666668
+      ],
+      "wins_ties_losses": [
+        124,
+        286,
+        190
+      ]
+    },
+    "minus_K2": {
+      "mean": 0.095,
+      "per_training_seed": [
+        0.155,
+        0.03,
+        0.1
+      ],
+      "ci95_cases": [
+        0.009999999999999995,
+        0.18166666666666664
+      ],
+      "wins_ties_losses": [
+        105,
+        338,
+        157
+      ]
+    }
+  }
+}

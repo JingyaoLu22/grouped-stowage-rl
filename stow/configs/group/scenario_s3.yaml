@@ -1,0 +1,5 @@
+# Yunqi et al. Scenario 3 (3x5x3 vessel, 8x5x5 yard, 45 containers, 8 groups). Interleaved demand.
+base: scenario_s2.yaml
+name: s3
+environment:
+  yard_shape: [8, 5, 5]

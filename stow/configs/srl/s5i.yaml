@@ -1,0 +1,6 @@
+# Vessel [8,5,5], yard [8,5,5], 200 containers, 12 classes (same instances as the 200-container DQN runs).
+base: scenario_s5i.yaml
+name: srl_s5i
+output_dir: runs/srl
+instances:
+  val: {mode: range, start: 2000000, count: 20}

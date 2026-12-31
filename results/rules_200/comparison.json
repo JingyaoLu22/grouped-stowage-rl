@@ -1,0 +1,190 @@
+{
+  "scenario": "transfer_200_rules",
+  "containers": 200,
+  "cases": 200,
+  "orders": [
+    "layer"
+  ],
+  "training_boxes": 45,
+  "independently_verified": true,
+  "training_seeds": [
+    0
+  ],
+  "optimum_by_order": {
+    "layer": 141.475
+  },
+  "comparisons": [
+    {
+      "method": "Full MILP",
+      "group_size": 200,
+      "training": "",
+      "mean_reshuffles": 141.475,
+      "gap": 0.0,
+      "optimal_count": 200,
+      "n": 200,
+      "optimal_percent": 100.0
+    },
+    {
+      "method": "Greedy",
+      "group_size": 1,
+      "training": "",
+      "mean_reshuffles": 145.295,
+      "gap": 3.82,
+      "optimal_count": 4,
+      "n": 200,
+      "optimal_percent": 2.0
+    },
+    {
+      "method": "Group-based MILP",
+      "group_size": 1,
+      "training": "",
+      "mean_reshuffles": 145.35,
+      "gap": 3.875,
+      "optimal_count": 6,
+      "n": 200,
+      "optimal_percent": 3.0
+    },
+    {
+      "method": "ISQ",
+      "group_size": 1,
+      "training": "layer",
+      "mean_reshuffles": 143.89,
+      "gap": 2.415,
+      "optimal_count": 17,
+      "n": 200,
+      "optimal_percent": 8.5
+    },
+    {
+      "method": "RL-D²",
+      "group_size": 1,
+      "training": "layer",
+      "mean_reshuffles": 144.265,
+      "gap": 2.79,
+      "optimal_count": 12,
+      "n": 200,
+      "optimal_percent": 6.0
+    },
+    {
+      "method": "SRL",
+      "group_size": 1,
+      "training": "layer",
+      "mean_reshuffles": 146.255,
+      "gap": 4.78,
+      "optimal_count": 4,
+      "n": 200,
+      "optimal_percent": 2.0
+    },
+    {
+      "method": "Group-based MILP",
+      "group_size": 2,
+      "training": "",
+      "mean_reshuffles": 144.88,
+      "gap": 3.405,
+      "optimal_count": 11,
+      "n": 200,
+      "optimal_percent": 5.5
+    },
+    {
+      "method": "Group-based MILP",
+      "group_size": 4,
+      "training": "",
+      "mean_reshuffles": 144.38,
+      "gap": 2.905,
+      "optimal_count": 10,
+      "n": 200,
+      "optimal_percent": 5.0
+    },
+    {
+      "method": "ISQ",
+      "group_size": 4,
+      "training": "layer",
+      "mean_reshuffles": 143.8,
+      "gap": 2.325,
+      "optimal_count": 20,
+      "n": 200,
+      "optimal_percent": 10.0
+    },
+    {
+      "method": "RL-D²",
+      "group_size": 4,
+      "training": "layer",
+      "mean_reshuffles": 143.925,
+      "gap": 2.45,
+      "optimal_count": 17,
+      "n": 200,
+      "optimal_percent": 8.5
+    },
+    {
+      "method": "SRL",
+      "group_size": 4,
+      "training": "layer",
+      "mean_reshuffles": 144.31,
+      "gap": 2.835,
+      "optimal_count": 14,
+      "n": 200,
+      "optimal_percent": 7.0
+    },
+    {
+      "method": "Group-based MILP",
+      "group_size": 8,
+      "training": "",
+      "mean_reshuffles": 143.36,
+      "gap": 1.885,
+      "optimal_count": 30,
+      "n": 200,
+      "optimal_percent": 15.0
+    },
+    {
+      "method": "Group-based MILP",
+      "group_size": 15,
+      "training": "",
+      "mean_reshuffles": 142.665,
+      "gap": 1.19,
+      "optimal_count": 62,
+      "n": 200,
+      "optimal_percent": 31.0
+    }
+  ],
+  "paired": {
+    "ISQ K4 - group MILP W4": {
+      "mean": -0.58,
+      "ci95": [
+        -0.78,
+        -0.37
+      ],
+      "lower": 103,
+      "equal": 48,
+      "higher": 49
+    },
+    "RL-D² K4 - group MILP W4": {
+      "mean": -0.455,
+      "ci95": [
+        -0.67,
+        -0.245
+      ],
+      "lower": 91,
+      "equal": 56,
+      "higher": 53
+    },
+    "SRL K4 - group MILP W4": {
+      "mean": -0.07,
+      "ci95": [
+        -0.27,
+        0.13
+      ],
+      "lower": 74,
+      "equal": 55,
+      "higher": 71
+    },
+    "ISQ K4 - RL-D2 K4": {
+      "mean": -0.125,
+      "ci95": [
+        -0.3,
+        0.05
+      ],
+      "lower": 68,
+      "equal": 78,
+      "higher": 54
+    }
+  }
+}

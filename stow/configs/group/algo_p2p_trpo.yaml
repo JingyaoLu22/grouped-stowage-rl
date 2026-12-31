@@ -1,0 +1,8 @@
+# Unchanged MaskableTRPO (algorithms/TRPO.py) + MlpPolicy, default hyperparameters.
+p2p:
+  algorithm: trpo
+  total_timesteps: 100000
+  eval_every: 10000
+  seed: 0
+  hyperparameters:
+    gamma: 0.99

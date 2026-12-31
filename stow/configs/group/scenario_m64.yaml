@@ -1,0 +1,8 @@
+# 64 containers, 8 groups, 4x4x4 vessel and yard.
+base: scenario_s2.yaml
+name: m64
+environment:
+  vessel_shape: [4, 4, 4]
+  yard_shape: [4, 4, 4]
+  num_containers: 64
+  group_num: 8

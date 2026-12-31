@@ -1,0 +1,19 @@
+# MaskablePPO with the hyperparameters of configs/spge.ppo.yaml, copied verbatim
+# (HPO'd for SPAEC 8x5x5; note ent_coef equals gae_lambda there, which looks like a copy slip).
+p2p:
+  algorithm: ppo
+  total_timesteps: 100000
+  eval_every: 10000
+  seed: 0
+  hyperparameters:
+    gamma: 0.20272163868001408
+    learning_rate: 0.00002856486259800867
+    gae_lambda: 0.9782606377240004
+    n_steps: 1024
+    max_grad_norm: 4.941275830905105
+    ent_coef: 0.9782606377240004
+    policy_kwargs:
+      activation_fn: relu
+      net_arch:
+        pi: [64]
+        vf: [64]

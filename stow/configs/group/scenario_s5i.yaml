@@ -1,0 +1,5 @@
+# Interleaved variant of Scenario 5 (12 groups -> 74 demand blocks). Scale scenario.
+base: scenario_s5.yaml
+name: s5i
+environment:
+  group_num: 12

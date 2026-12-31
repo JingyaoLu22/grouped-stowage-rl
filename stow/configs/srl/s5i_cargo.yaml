@@ -1,0 +1,11 @@
+# Frozen S2 SRL policies on the existing interleaved S5i (8 x 5 x 5).
+base: s5i_size.yaml
+name: srl_s5i_cargo
+environment:
+  cargo:
+    stack_limit_t: 90
+    active_reefers: 22
+    powered_slots: 36
+    mask: chain
+instances:
+  eval: {mode: range, start: 3000000, count: 200}

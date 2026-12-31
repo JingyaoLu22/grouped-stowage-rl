@@ -1,0 +1,5 @@
+{"case": 5000000, "best_plan": 17267, "proven_lower_bound": 17267, "cross_bay_forced": 17264, "inside_bay": 3, "inside_bay_pairs": 668, "all_pairs": 35000, "seconds": 77.02739291599937}
+{"case": 5000001, "best_plan": 17084, "proven_lower_bound": 17084, "cross_bay_forced": 17083, "inside_bay": 1, "inside_bay_pairs": 651, "all_pairs": 35000, "seconds": 99.57690937499956}
+{"case": 5000004, "best_plan": 17410, "proven_lower_bound": 17410, "cross_bay_forced": 17407, "inside_bay": 3, "inside_bay_pairs": 690, "all_pairs": 35000, "seconds": 102.47297816700029}
+{"case": 5000003, "best_plan": 17110, "proven_lower_bound": 17110, "cross_bay_forced": 17109, "inside_bay": 1, "inside_bay_pairs": 740, "all_pairs": 35000, "seconds": 103.13086741700045}
+{"case": 5000002, "best_plan": 17158, "proven_lower_bound": 17158, "cross_bay_forced": 17156, "inside_bay": 2, "inside_bay_pairs": 737, "all_pairs": 35000, "seconds": 108.38331525000012}

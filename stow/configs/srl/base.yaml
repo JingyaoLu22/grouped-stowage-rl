@@ -1,0 +1,29 @@
+# SRL defaults, merged on top of a scenario of stow/configs/group/.
+# Values marked (paper) follow the hyperparameter tables; the others are starting points that
+# were tuned on validation instances only.
+group_env:
+  group_size: 4
+  reward_timing: commit
+  gamma: 1.0               # undiscounted: equals the evaluation metric for every K
+  discount_mode: per_assignment
+srl:
+  total_assignments: 100000
+  buffer_size: 50000
+  batch_size: 32
+  lr_actor: 0.0003
+  lr_critic: 0.0003
+  learning_starts: 1000
+  critic_only: 1000
+  updates_per_assignment: 0.25
+  sigma_f: [1.0, 0.25]
+  sigma_b: [1.0, 0.5]      # (paper) decreasing; DAP 2 -> 1, DVSP 1 -> 0.1
+  eps: 1.0                 # (paper) DAP / SVSP / SMSP
+  tau: [0.5, 0.5]          # in relocations
+  n_candidates: 16
+  n_fy: 16
+  include_unperturbed: true
+  target_update_interval: 200
+  reward_scale: 0.1
+  known_reward: false
+  eval_every: 10000
+  seed: 0

@@ -1,0 +1,4 @@
+# Scenario 2 with 20ft/40ft containers (one size per vessel stack). Same yards and demand as s2.
+base: scenario_s2.yaml
+name: s2_size
+environment: {container_sizes: true, forty_fraction: 0.3}

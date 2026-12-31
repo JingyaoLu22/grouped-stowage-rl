@@ -1,0 +1,9 @@
+# RL-D2 (diffusion_assign), merged after all SRL configs. Budget, critic, replay, number of candidates
+# and learning rates stay those of the `srl` section, so only the actor and its update differ from SRL.
+algorithm: diffusion
+nets:
+  actor: {type: diffusion, den_layers: 1}
+diffusion:
+  on_policy_diffusion: true
+  kl_eps: [1.0, 0.1]
+  polyak: 0.005

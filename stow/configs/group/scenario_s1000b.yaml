@@ -1,0 +1,10 @@
+# Large interleaved scenario with tall stacks: 25x5x8 vessel and yard, 1000 containers, 40 groups.
+base: scenario_s2.yaml
+name: s1000b
+environment:
+  vessel_shape: [25, 5, 8]
+  yard_shape: [25, 5, 8]
+  num_containers: 1000
+  group_num: 40
+instances:
+  eval: {mode: range, start: 1000000, count: 3}

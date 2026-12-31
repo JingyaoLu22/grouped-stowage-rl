@@ -1,0 +1,40 @@
+{
+  "cases": 200,
+  "milp": {
+    "mean": 18.65,
+    "proven_optimal": 1.0
+  },
+  "milp_inversions": 11.635,
+  "g0.203_k1_s0": {
+    "mean": 21.005,
+    "gap": 2.355,
+    "gap_ci95": [
+      2.17,
+      2.5401249999999984
+    ],
+    "optimal_fraction": 0.075,
+    "inversions": 11.93
+  },
+  "g0.203_k4_s0": {
+    "mean": 19.65,
+    "gap": 1.0,
+    "gap_ci95": [
+      0.87,
+      1.135
+    ],
+    "optimal_fraction": 0.36,
+    "inversions": 13.265
+  },
+  "g0.203_k4_s0_minus_g0.203_k1_s0": {
+    "mean": -1.355,
+    "ci95": [
+      -1.535,
+      -1.17
+    ],
+    "better_tie_worse": [
+      149,
+      42,
+      9
+    ]
+  }
+}

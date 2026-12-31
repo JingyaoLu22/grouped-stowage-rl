@@ -1,0 +1,13 @@
+# Unchanged sb3_contrib MaskablePPO + MlpPolicy on the flat StowageEnv observation.
+p2p:
+  algorithm: ppo
+  total_timesteps: 100000
+  eval_every: 10000
+  seed: 0
+  hyperparameters:
+    gamma: 0.99
+    learning_rate: 0.0003
+    n_steps: 1024
+    batch_size: 64
+    gae_lambda: 0.95
+    ent_coef: 0.01

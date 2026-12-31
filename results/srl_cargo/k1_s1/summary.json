@@ -1,0 +1,26 @@
+{
+  "split": "test",
+  "checkpoint": "model.pt",
+  "runs": [
+    "runs/srl_cargo/k1_s1"
+  ],
+  "summary": {
+    "srl:k1_s1": {
+      "shifters": {
+        "n": 200,
+        "mean": 17.46,
+        "std": 3.427409470488165,
+        "min": 6.0,
+        "q25": 15.0,
+        "median": 17.0,
+        "q75": 20.0,
+        "max": 26.0,
+        "ci95_low": 16.985,
+        "ci95_high": 17.915
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.01536233514392734
+    }
+  }
+}

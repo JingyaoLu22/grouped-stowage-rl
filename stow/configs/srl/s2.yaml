@@ -1,0 +1,6 @@
+# Vessel [3,5,3], yard [3,5,3], 45 containers, 8 classes (same instances as the group DQN runs).
+base: scenario_s2.yaml
+name: srl_s2
+output_dir: runs/srl
+instances:
+  val: {mode: range, start: 2000000, count: 50}   # tuning, monitoring, best-checkpoint choice

@@ -1,0 +1,70 @@
+{
+  "scenario": "s2_rules",
+  "sequencer": "layer",
+  "test_cases": 200,
+  "all_window_optima_proven": true,
+  "plans_replayed": 1200,
+  "full_matches_saved_optimum": true,
+  "windows": {
+    "1": {
+      "mean": 20.3,
+      "gap": 1.65,
+      "optimal_count": 40,
+      "optimal_fraction": 0.2,
+      "gap_ci95": [
+        1.47,
+        1.825124999999998
+      ]
+    },
+    "2": {
+      "mean": 20.105,
+      "gap": 1.455,
+      "optimal_count": 48,
+      "optimal_fraction": 0.24,
+      "gap_ci95": [
+        1.29,
+        1.63
+      ]
+    },
+    "4": {
+      "mean": 19.79,
+      "gap": 1.14,
+      "optimal_count": 66,
+      "optimal_fraction": 0.33,
+      "gap_ci95": [
+        0.9948750000000001,
+        1.295
+      ]
+    },
+    "8": {
+      "mean": 19.34,
+      "gap": 0.69,
+      "optimal_count": 99,
+      "optimal_fraction": 0.495,
+      "gap_ci95": [
+        0.58,
+        0.805
+      ]
+    },
+    "15": {
+      "mean": 18.65,
+      "gap": 0.0,
+      "optimal_count": 200,
+      "optimal_fraction": 1.0,
+      "gap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "45": {
+      "mean": 18.65,
+      "gap": 0.0,
+      "optimal_count": 200,
+      "optimal_fraction": 1.0,
+      "gap_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

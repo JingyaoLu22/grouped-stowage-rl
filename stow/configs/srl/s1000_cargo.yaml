@@ -1,0 +1,13 @@
+# Frozen S2 policies on S1000. Keep S5i's five-tier mass limit and power ratios.
+base: scenario_s1000.yaml
+name: srl_s1000_cargo
+environment:
+  container_sizes: true
+  forty_fraction: 0.3
+  cargo:
+    stack_limit_t: 90
+    active_reefers: 110
+    powered_slots: 180
+    mask: chain
+instances:
+  eval: {mode: range, start: 4000000, count: 10}

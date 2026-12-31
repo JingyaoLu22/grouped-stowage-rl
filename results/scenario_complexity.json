@@ -1,0 +1,66 @@
+{
+  "cases": 30,
+  "start": 2000000,
+  "scenarios": {
+    "classes": {
+      "legal_per_step": 3.5555555555555554,
+      "forced_steps": 0.17777777777777778,
+      "trap_share_of_local": 0.0,
+      "steps_with_trap": 0.0,
+      "joint_actions_k4_median": 56.0,
+      "joint_actions_k4_mean": 303.9166666666667,
+      "legality_check_ms": 0.0020253362958168575,
+      "random_plan": 22.966666666666665,
+      "milp_optimum": 15.833333333333334,
+      "headroom": 7.133333333333331,
+      "milp_binaries": 275.0,
+      "milp_rows": 364.6666666666667,
+      "milp_seconds": 0.009624748566784547
+    },
+    "+lengths": {
+      "legal_per_step": 2.9303703703703703,
+      "forced_steps": 0.2674074074074074,
+      "trap_share_of_local": 0.06155349794238683,
+      "steps_with_trap": 0.15185185185185185,
+      "joint_actions_k4_median": 24.0,
+      "joint_actions_k4_mean": 166.41944444444445,
+      "legality_check_ms": 0.019044562217863534,
+      "random_plan": 23.0,
+      "milp_optimum": 16.033333333333335,
+      "headroom": 6.966666666666665,
+      "milp_binaries": 275.0,
+      "milp_rows": 409.6666666666667,
+      "milp_seconds": 0.013046579166802985
+    },
+    "+mass, reefer": {
+      "legal_per_step": 2.4637037037037035,
+      "forced_steps": 0.40370370370370373,
+      "trap_share_of_local": 0.13284303350970014,
+      "steps_with_trap": 0.2896296296296296,
+      "joint_actions_k4_median": 10.0,
+      "joint_actions_k4_mean": 83.88333333333334,
+      "legality_check_ms": 0.030456461463472806,
+      "random_plan": 22.8,
+      "milp_optimum": 16.7,
+      "headroom": 6.100000000000001,
+      "milp_binaries": 254.26666666666668,
+      "milp_rows": 406.6666666666667,
+      "milp_seconds": 0.012002805533181041
+    },
+    "+5 new rules": {
+      "legal_per_step": 1.6933333333333334,
+      "forced_steps": 0.6259259259259259,
+      "trap_share_of_local": 0.1837548500881834,
+      "steps_with_trap": 0.3503703703703704,
+      "joint_actions_k4_median": 4.0,
+      "joint_actions_k4_mean": 15.902777777777779,
+      "legality_check_ms": 0.022645929668754065,
+      "random_plan": 22.833333333333332,
+      "milp_optimum": 18.833333333333332,
+      "headroom": 4.0,
+      "milp_binaries": 204.6,
+      "milp_rows": 398.8333333333333,
+      "milp_seconds": 0.011087979066784708
+    }
+  }
+}

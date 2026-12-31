@@ -1,0 +1,8 @@
+# Unchanged MaskableA2C (algorithms/A2C.py) + MlpPolicy, default hyperparameters.
+p2p:
+  algorithm: a2c
+  total_timesteps: 100000
+  eval_every: 10000
+  seed: 0
+  hyperparameters:
+    gamma: 0.99

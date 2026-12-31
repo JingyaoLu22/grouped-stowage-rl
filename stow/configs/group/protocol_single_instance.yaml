@@ -1,0 +1,4 @@
+# Overlay reproducing the original protocol: train and evaluate on the single instance seed 4307.
+instances:
+  train: {mode: fixed, seeds: [4307]}
+  eval: {mode: fixed, seeds: [4307]}

@@ -1,0 +1,4 @@
+# m64 with 20ft/40ft containers (one size per vessel stack).
+base: scenario_m64.yaml
+name: m64_size
+environment: {container_sizes: true, forty_fraction: 0.3}

@@ -1,0 +1,9 @@
+# Yunqi et al. Scenario 5 (8x5x5, 200 containers, 8 groups). Block demand: each group is demanded
+# in one contiguous block and greedy min-shifter selection is provably optimal. Control scenario.
+base: scenario_s2.yaml
+name: s5
+environment:
+  vessel_shape: [8, 5, 5]
+  yard_shape: [8, 5, 5]
+  num_containers: 200
+  group_num: 8

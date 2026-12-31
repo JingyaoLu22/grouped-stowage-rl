@@ -1,0 +1,15 @@
+# Matched relational actor and critic for a CPU experiment, merged after final.yaml.
+# Keep K + lookahead_slots = 4 for each run. Measure the budget in physical loads.
+nets:
+  actor: {d_model: 32, n_heads: 2, n_layers: 1, ff: 64}
+  critic: {d_model: 32, n_heads: 2, n_layers: 1, ff: 64}
+srl:
+  total_assignments: 18000
+  batch_size: 16
+  buffer_size: 18000
+  learning_starts: 900
+  critic_only: 900
+  n_candidates: 8
+  n_fy: 8
+  eval_every: 4500
+  log_every: 900

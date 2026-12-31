@@ -1,0 +1,122 @@
+{
+  "cargo_w1": {
+    "mean_shifters": 18.705,
+    "gap_to_full": 2.275,
+    "gap_ci95": [
+      2.075,
+      2.485
+    ],
+    "optimal_fraction": 0.11,
+    "median_solve_s": 0.41943589550010074
+  },
+  "cargo_w2": {
+    "mean_shifters": 18.51,
+    "gap_to_full": 2.08,
+    "gap_ci95": [
+      1.89,
+      2.28
+    ],
+    "optimal_fraction": 0.13,
+    "median_solve_s": 0.22341900049923424
+  },
+  "cargo_w4": {
+    "mean_shifters": 18.25,
+    "gap_to_full": 1.82,
+    "gap_ci95": [
+      1.66,
+      1.985
+    ],
+    "optimal_fraction": 0.135,
+    "median_solve_s": 0.11705562499992084
+  },
+  "cargo_w8": {
+    "mean_shifters": 17.33,
+    "gap_to_full": 0.9,
+    "gap_ci95": [
+      0.775,
+      1.025
+    ],
+    "optimal_fraction": 0.385,
+    "median_solve_s": 0.06421906199921068
+  },
+  "cargo_w15": {
+    "mean_shifters": 16.43,
+    "gap_to_full": 0.0,
+    "gap_ci95": [
+      0.0,
+      0.0
+    ],
+    "optimal_fraction": 1.0,
+    "median_solve_s": 0.0374203960000159
+  },
+  "cargo_w45": {
+    "mean_shifters": 16.43,
+    "gap_to_full": 0.0,
+    "gap_ci95": [
+      0.0,
+      0.0
+    ],
+    "optimal_fraction": 1.0,
+    "median_solve_s": 0.017651395500251965
+  },
+  "plain_w1": {
+    "mean_shifters": 17.97,
+    "gap_to_full": 2.25,
+    "gap_ci95": [
+      2.045,
+      2.465
+    ],
+    "optimal_fraction": 0.14,
+    "median_solve_s": 0.41111314600038895
+  },
+  "plain_w2": {
+    "mean_shifters": 17.71,
+    "gap_to_full": 1.99,
+    "gap_ci95": [
+      1.82,
+      2.165
+    ],
+    "optimal_fraction": 0.085,
+    "median_solve_s": 0.20831647899922245
+  },
+  "plain_w4": {
+    "mean_shifters": 17.425,
+    "gap_to_full": 1.705,
+    "gap_ci95": [
+      1.54,
+      1.875
+    ],
+    "optimal_fraction": 0.18,
+    "median_solve_s": 0.11133158299981005
+  },
+  "plain_w8": {
+    "mean_shifters": 16.565,
+    "gap_to_full": 0.845,
+    "gap_ci95": [
+      0.72,
+      0.975
+    ],
+    "optimal_fraction": 0.435,
+    "median_solve_s": 0.0618656459992053
+  },
+  "plain_w15": {
+    "mean_shifters": 15.72,
+    "gap_to_full": 0.0,
+    "gap_ci95": [
+      0.0,
+      0.0
+    ],
+    "optimal_fraction": 1.0,
+    "median_solve_s": 0.0345178545003364
+  },
+  "plain_w45": {
+    "mean_shifters": 15.72,
+    "gap_to_full": 0.0,
+    "gap_ci95": [
+      0.0,
+      0.0
+    ],
+    "optimal_fraction": 1.0,
+    "median_solve_s": 0.01752629199927469
+  }
+}

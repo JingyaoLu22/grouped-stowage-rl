@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Tool caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Experiment tracking / logs
+wandb/
+*.log
+*.err
+/hpo_studies/
+/outputs/
+runs/
+data1/
+
+# Trained models
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Local tool state
+.claude/worktrees/
+.claude/settings.local.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

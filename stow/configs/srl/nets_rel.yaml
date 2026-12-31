@@ -1,0 +1,4 @@
+# Relation-aware encoder of the existing group DQN, separate weights for actor and critic.
+nets:
+  actor: {type: rel, d_model: 64, n_heads: 4, n_layers: 2, ff: 128}
+  critic: {type: rel, d_model: 64, n_heads: 4, n_layers: 2, ff: 128, action_layers: 1, n_critics: 1}

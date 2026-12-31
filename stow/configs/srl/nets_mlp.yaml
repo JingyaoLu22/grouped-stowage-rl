@@ -1,0 +1,4 @@
+# Simplest networks (no attention): first pipeline check and ablation.
+nets:
+  actor: {type: mlp, hidden: 128, layers: 2}
+  critic: {type: mlp, hidden: 256, layers: 2, n_critics: 1}

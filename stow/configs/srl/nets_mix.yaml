@@ -1,0 +1,4 @@
+# Simple MLP actor, relation-aware joint critic.
+nets:
+  actor: {type: mlp, hidden: 128, layers: 2}
+  critic: {type: rel, d_model: 64, n_heads: 4, n_layers: 2, ff: 128, action_layers: 1, n_critics: 1}

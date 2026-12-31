@@ -1,0 +1,14 @@
+# Use the same PPO settings for both policy architectures.
+base: algo_p2p_ppo.yaml
+p2p:
+  policy: shared
+  total_timesteps: 50400
+  eval_every: 10080
+  hyperparameters:
+    device: cpu
+    n_steps: 720
+    n_epochs: 5
+    batch_size: 120
+    learning_rate: 0.003
+    gamma: 1.0
+    gae_lambda: 0.90

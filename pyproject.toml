@@ -1,0 +1,52 @@
+[project]
+name = "stow"
+version = "0.1.0"
+description = "Simulation, optimisation and reinforcement learning for vessel stowage"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gymnasium==1.0.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.1",
+    "pandas>=2.3.3",
+    "pettingzoo>=1.25.0",
+    "pygame>=2.6.1",
+    "pyyaml>=6",
+    "sb3-contrib==2.7.0",
+    "scipy>=1.17.0",
+    "stable-baselines3==2.7.0",
+    "tensorboard>=2.20.0",
+    "torch>=2.14.0",
+    "wandb>=0.24.0",
+]
+
+# CUDA builds of torch for Linux x86_64 with an NVIDIA GPU, picked
+# with --extra: torch then comes from the PyTorch index instead of PyPI. Without
+# an extra (local development), torch comes from PyPI as before.
+[project.optional-dependencies]
+cu126 = ["torch>=2.14.0"]
+cu130 = ["torch>=2.14.0"]
+ilp = ["pulp>=2.9,<4"]
+hpo = ["optuna>=4,<5"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.uv]
+conflicts = [[{ extra = "cu126" }, { extra = "cu130" }]]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu126", extra = "cu126" },
+    { index = "pytorch-cu130", extra = "cu130" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

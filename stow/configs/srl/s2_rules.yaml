@@ -1,0 +1,7 @@
+# SRL on S2 with the extra cargo rules. Same validation and test seeds as the cargo comparison.
+base: scenario_s2_rules.yaml
+name: srl_s2_rules
+output_dir: runs/srl_rules
+instances:
+  val: {mode: range, start: 1000000, count: 20}
+  eval: {mode: range, start: 2000000, count: 200}

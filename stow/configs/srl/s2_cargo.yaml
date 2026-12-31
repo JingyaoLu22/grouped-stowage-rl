@@ -1,0 +1,7 @@
+# Use cargo's original held-out set as instances.eval (eval_srl.py --split test).
+base: scenario_s2_cargo.yaml
+name: srl_s2_cargo
+output_dir: runs/srl_cargo
+instances:
+  val: {mode: range, start: 1000000, count: 20}
+  eval: {mode: range, start: 2000000, count: 200}

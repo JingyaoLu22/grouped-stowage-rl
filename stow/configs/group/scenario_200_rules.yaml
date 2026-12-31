@@ -1,0 +1,21 @@
+# 200-container transfer benchmark. Keep the S2 Rules class size pattern
+# (five boxes per class except a final class of ten), contained in each bay.
+base: scenario_s2_rules.yaml
+name: transfer_200_rules
+environment:
+  vessel_shape: [10, 5, 4]
+  yard_shape: [10, 5, 4]
+  num_containers: 200
+  group_num: 39
+  cargo:
+    stack_limit_t: 72
+    active_reefers: 22
+    powered_slots: 36
+    mask: bay
+    rules:
+      pallet_wide: 13
+      wide_slots: 36
+      deck_only: 9
+      hold_only: 9
+instances:
+  test: {mode: range, start: 3000000, count: 200}

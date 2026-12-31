@@ -1,0 +1,19 @@
+# S2 cargo (lengths, 54 t stack mass, five active reefers on eight plugs) plus the rules in
+# group_assign/cargo_rules.py: weight class, vertical weight order, high-cube clearance below the
+# hatch, pallet-wide slots, deck/hold restrictions, and discharge priority as a separate count.
+# Synthetic pilot parameters, not vessel data. Chosen so that every rule binds while a random legal
+# plan still pays about four reshuffles more than the optimum (validation seeds 1,000,000-1,000,019).
+base: scenario_s2_cargo.yaml
+name: s2_rules
+environment:
+  cargo:
+    rules:
+      slot_class_fraction: 0.2
+      vertical_tolerance_t: 10
+      high_cube_fraction: 0.3
+      high_cube_slack: 0.5
+      pallet_wide: 3
+      wide_slots: 8
+      deck_only: 2
+      hold_only: 2
+      priority_levels: 3

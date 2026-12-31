@@ -1,0 +1,11 @@
+# Medium interleaved scenario with tall stacks: 10x5x8 vessel and yard, 400 containers, 16 groups.
+# Scaled-down sibling of scenario_s1000b (same stack height, 25 containers per group).
+base: scenario_s2.yaml
+name: s400
+environment:
+  vessel_shape: [10, 5, 8]
+  yard_shape: [10, 5, 8]
+  num_containers: 400
+  group_num: 16
+instances:
+  eval: {mode: range, start: 1000000, count: 50}   # test; K is selected on seeds 2000000-2000019

@@ -1,0 +1,170 @@
+{
+  "split": "test",
+  "checkpoint": "model.pt",
+  "runs": [
+    "runs/verify_levels/s2_k1_s0",
+    "runs/verify_levels/s2_k1_s1",
+    "runs/verify_levels/s2_k1_s2",
+    "runs/verify_levels/s2_k2_s0",
+    "runs/verify_levels/s2_k2_s1",
+    "runs/verify_levels/s2_k2_s2",
+    "runs/verify_levels/s2_k4_s0",
+    "runs/verify_levels/s2_k4_s1",
+    "runs/verify_levels/s2_k4_s2"
+  ],
+  "summary": {
+    "srl:s2_k1_s0": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.365,
+        "std": 3.26266762021509,
+        "min": 7.0,
+        "q25": 14.0,
+        "median": 16.0,
+        "q75": 19.0,
+        "max": 26.0,
+        "ci95_low": 15.935,
+        "ci95_high": 16.790125
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.012760261924786392
+    },
+    "srl:s2_k1_s1": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.385,
+        "std": 3.3410459349877986,
+        "min": 7.0,
+        "q25": 14.0,
+        "median": 16.0,
+        "q75": 19.0,
+        "max": 26.0,
+        "ci95_low": 15.955,
+        "ci95_high": 16.81
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.012689602914656461
+    },
+    "srl:s2_k1_s2": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.29,
+        "std": 3.303097373876001,
+        "min": 7.0,
+        "q25": 14.0,
+        "median": 16.0,
+        "q75": 19.0,
+        "max": 25.0,
+        "ci95_low": 15.86,
+        "ci95_high": 16.72
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.012240685139877314
+    },
+    "srl:s2_k2_s0": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.435,
+        "std": 3.358896534525623,
+        "min": 7.0,
+        "q25": 14.0,
+        "median": 16.0,
+        "q75": 19.0,
+        "max": 26.0,
+        "ci95_low": 15.985,
+        "ci95_high": 16.875125
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.006922078619954846
+    },
+    "srl:s2_k2_s1": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.28,
+        "std": 3.398432982076937,
+        "min": 6.0,
+        "q25": 14.0,
+        "median": 16.0,
+        "q75": 19.0,
+        "max": 26.0,
+        "ci95_low": 15.835,
+        "ci95_high": 16.720125
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.006577402985049048
+    },
+    "srl:s2_k2_s2": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.265,
+        "std": 3.3090062878552113,
+        "min": 6.0,
+        "q25": 14.0,
+        "median": 16.0,
+        "q75": 19.0,
+        "max": 25.0,
+        "ci95_low": 15.81,
+        "ci95_high": 16.705
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.006591901324986793
+    },
+    "srl:s2_k4_s0": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.935,
+        "std": 3.2408781922939394,
+        "min": 7.0,
+        "q25": 15.0,
+        "median": 17.0,
+        "q75": 19.0,
+        "max": 27.0,
+        "ci95_low": 16.509875,
+        "ci95_high": 17.365125
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.003449438374886995
+    },
+    "srl:s2_k4_s1": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.1,
+        "std": 3.2762277609635966,
+        "min": 6.0,
+        "q25": 14.0,
+        "median": 16.0,
+        "q75": 18.0,
+        "max": 26.0,
+        "ci95_low": 15.675,
+        "ci95_high": 16.525
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.003768895449879892
+    },
+    "srl:s2_k4_s2": {
+      "shifters": {
+        "n": 200,
+        "mean": 16.115,
+        "std": 3.334270806195146,
+        "min": 6.0,
+        "q25": 14.0,
+        "median": 16.0,
+        "q75": 19.0,
+        "max": 25.0,
+        "ci95_low": 15.68,
+        "ci95_high": 16.555
+      },
+      "completion_rate": 1.0,
+      "feasible_action_rate": 1.0,
+      "policy_time_s": 0.003779794015076732
+    }
+  }
+}

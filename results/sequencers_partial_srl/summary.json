@@ -1,0 +1,157 @@
+{
+  "cases": 200,
+  "sequencers": {
+    "layer": {
+      "optimum": 18.65,
+      "proven_optimal": 1.0,
+      "greedy": {
+        "mean": 1.7,
+        "ci95": [
+          1.525,
+          1.88
+        ],
+        "training_seeds": 1
+      },
+      "methods": {
+        "srl K=4": {
+          "zero-shot": {
+            "mean": 1.02,
+            "ci95": [
+              0.89,
+              1.155
+            ],
+            "training_seeds": 1
+          },
+          "mixed": {
+            "mean": 0.915,
+            "ci95": [
+              0.79,
+              1.045
+            ],
+            "training_seeds": 1
+          },
+          "specialised": {
+            "mean": 1.02,
+            "ci95": [
+              0.89,
+              1.155
+            ],
+            "training_seeds": 1
+          }
+        }
+      }
+    },
+    "layer-side": {
+      "optimum": 18.28,
+      "proven_optimal": 1.0,
+      "greedy": {
+        "mean": 1.725,
+        "ci95": [
+          1.545,
+          1.915
+        ],
+        "training_seeds": 1
+      },
+      "methods": {
+        "srl K=4": {
+          "zero-shot": {
+            "mean": 1.285,
+            "ci95": [
+              1.14,
+              1.44
+            ],
+            "training_seeds": 1
+          },
+          "mixed": {
+            "mean": 1.08,
+            "ci95": [
+              0.94,
+              1.225
+            ],
+            "training_seeds": 1
+          },
+          "specialised": {
+            "mean": 1.21,
+            "ci95": [
+              1.055,
+              1.375
+            ],
+            "training_seeds": 1
+          },
+          "loss": {
+            "mean": 0.075,
+            "ci95": [
+              -0.015,
+              0.16012499999999819
+            ],
+            "training_seeds": 1
+          }
+        }
+      }
+    },
+    "column": {
+      "optimum": 19.57,
+      "proven_optimal": 1.0,
+      "greedy": {
+        "mean": 1.19,
+        "ci95": [
+          1.045,
+          1.345
+        ],
+        "training_seeds": 1
+      },
+      "methods": {
+        "srl K=4": {
+          "zero-shot": {
+            "mean": 0.865,
+            "ci95": [
+              0.74,
+              0.985
+            ],
+            "training_seeds": 1
+          },
+          "mixed": {
+            "mean": 0.695,
+            "ci95": [
+              0.585,
+              0.805
+            ],
+            "training_seeds": 1
+          }
+        }
+      }
+    },
+    "column-side": {
+      "optimum": 18.61,
+      "proven_optimal": 1.0,
+      "greedy": {
+        "mean": 1.56,
+        "ci95": [
+          1.4,
+          1.73
+        ],
+        "training_seeds": 1
+      },
+      "methods": {
+        "srl K=4": {
+          "zero-shot": {
+            "mean": 1.105,
+            "ci95": [
+              0.96,
+              1.255
+            ],
+            "training_seeds": 1
+          },
+          "mixed": {
+            "mean": 0.88,
+            "ci95": [
+              0.76,
+              1.005
+            ],
+            "training_seeds": 1
+          }
+        }
+      }
+    }
+  }
+}

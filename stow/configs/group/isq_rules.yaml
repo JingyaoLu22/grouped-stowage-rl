@@ -1,0 +1,6 @@
+# Group DQN (ISQ) on S2 with the extra cargo rules, merged after algo_group_dqn.yaml.
+# Encoder size of configs/srl/cargo_comparison.yaml. Training only sees the validation cases;
+# experiments/compare_baselines.py evaluates the final model on the test cases.
+network: {d_model: 32, n_heads: 2, n_layers: 1, ff: 64}
+instances:
+  eval: {mode: range, start: 1000000, count: 20}

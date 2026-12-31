@@ -1,0 +1,6 @@
+# s2 with 20ft/40ft containers (one size per vessel stack).
+base: scenario_s2_size.yaml
+name: srl_s2_size
+output_dir: runs/srl
+instances:
+  val: {mode: range, start: 2000000, count: 50}

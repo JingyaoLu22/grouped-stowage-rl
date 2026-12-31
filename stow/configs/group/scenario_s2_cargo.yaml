@@ -1,0 +1,9 @@
+# Fixed slot order, one yard action per step. Pilot masses in tonnes, five active reefers.
+base: scenario_s2_size.yaml
+name: s2_cargo
+environment:
+  cargo:
+    stack_limit_t: 54
+    powered_slots: 8
+instances:
+  test: {mode: range, start: 2000000, count: 200}

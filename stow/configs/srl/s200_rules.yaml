@@ -1,0 +1,7 @@
+# Use the same config for training and held-out transfer evaluation.
+base: scenario_200_rules.yaml
+name: srl_200_rules
+output_dir: runs/srl_200_rules
+instances:
+  val: {mode: range, start: 1000000, count: 20}
+  eval: {mode: range, start: 3000000, count: 200}
